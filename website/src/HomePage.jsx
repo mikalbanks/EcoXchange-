@@ -3,12 +3,11 @@ export function HomePage() {
     <section className="horizon" aria-labelledby="mission">
       <img src="/assets/desert.webp" alt="" width="1672" height="941" fetchPriority="high" />
       <div className="mission-copy">
-        <p className="marker">Modular power systems</p>
         <h1 id="mission">Expand where<br />you can build.</h1>
-        <p className="intro">We’re developing modular on-site power for data centers facing grid delays.</p>
-        <a className="explore" href="#system">Explore the system <span aria-hidden="true">↓</span></a>
+        <p className="intro">We’re developing modular power systems for data centers that can’t wait for grid upgrades.</p>
+        <a className="explore" href="#system">Our technology <span aria-hidden="true">↓</span></a>
       </div>
-      <small>Concept render &nbsp; / &nbsp; New Mexico</small>
+      <small>New Mexico &nbsp; / &nbsp; Concept render</small>
     </section>
     <section className="chapter" id="system">
       <div>

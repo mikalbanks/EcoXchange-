@@ -1,31 +1,31 @@
 :root {
   --midnight:#101c2c; --graphite:#252a2d; --titanium:#f3f3ef;
-  --forest:#183d32; --signal:#aed0b2; --amber:#c58b48;
+  --forest:#183d32; --signal:#94b99e; --juniper:#20634d; --amber:#c58b48;
 }
 .desert-header {position:absolute;inset:0 0 auto;background:transparent;border:0}
 .desert-header .header-inner {width:93%;height:clamp(80px,7.3vw,124px);color:white}
 .desert-header .wordmark,.desert-header .wordmark span,.desert-header .menu-button {color:white}
-.desert-header .wordmark {font-size:clamp(25px,3.3vw,60px);font-weight:800}
+.desert-header .wordmark {font-size:clamp(25px,2.5vw,48px);font-weight:680;letter-spacing:-.035em}
 .desert-header .desktop-nav {gap:3vw}
-.desert-header .desktop-nav a,.desert-header .header-cta {font-size:clamp(16px,1.2vw,22px)}
-.desert-header .header-cta {border:1px solid white;background:transparent;border-radius:0;padding:10px 16px}
+.desert-header .desktop-nav a,.desert-header .header-cta {font-size:clamp(15px,1.1vw,21px)}
+.desert-header .header-cta {border:1px solid #ffffff80;background:transparent;border-radius:0;padding:10px 16px}
 .desert-header .header-cta:hover {color:var(--midnight);background:var(--signal)}
 .desert-header .desktop-nav a:hover {color:var(--signal)}
 .desert-header :focus-visible,.horizon :focus-visible,.scout :focus-visible {outline-color:var(--signal)}
 .desert {color:var(--graphite);background:var(--titanium)}
 .horizon {position:relative;isolation:isolate;background:var(--midnight);color:white;display:grid;align-items:center;min-height:max(640px,100svh);padding:clamp(120px,9vw,200px) 3.5vw 90px}
 .horizon img,.horizon::before {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% center;z-index:-2}
-.horizon::before {content:"";z-index:-1;background:linear-gradient(90deg,#08142391,#08142358 36%,transparent 68%),linear-gradient(0deg,#07101bbc,transparent 15%,transparent 80%,#09132252)}
-.marker,.horizon small,.chapter figcaption {font:600 clamp(12px,1.1vw,18px)/1.5 Geist,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase}
+.horizon::before {content:"";z-index:-1;background:linear-gradient(90deg,#061c21bf,#07172096 32%,transparent 69%),linear-gradient(0deg,#07101bbc,transparent 15%,transparent 80%,#09132252)}
+.marker,.horizon small,.chapter figcaption {font:600 clamp(12px,1vw,17px)/1.5 Geist,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase}
 .marker {display:flex;align-items:center;gap:1.3em}
 .marker::before {content:"";width:3.6em;height:4px;background:var(--signal)}
-.horizon h1 {font-size:clamp(60px,5.85vw,130px);line-height:.98;font-weight:730;letter-spacing:-.056em;margin:.33em 0 .28em}
-.horizon .intro {font-size:clamp(20px,1.65vw,36px);line-height:1.36;max-width:21em;letter-spacing:-.022em;text-wrap:balance}
-.explore {display:inline-flex;gap:.8em;align-items:center;margin-top:2.2em;padding:.72em 1.4em;font-size:clamp(17px,1.4vw,28px);font-weight:700;background:var(--signal);color:#0a201a}
+.horizon h1 {font-size:clamp(60px,6.25vw,130px);line-height:1.02;font-weight:510;letter-spacing:-.04em;margin:.33em 0 .28em}
+.horizon .intro {font-size:clamp(18px,1.42vw,30px);line-height:1.36;max-width:21em;letter-spacing:-.006em;text-wrap:balance}
+.explore {display:inline-flex;gap:2em;align-items:center;margin-top:2.2em;padding:.72em 1.4em;font-size:clamp(16px,1.12vw,23px);font-weight:550;background:var(--juniper);color:white;min-height:50px}
 .explore span {font-size:1.25em;line-height:1}
-.explore:hover {background:var(--titanium)}
+.explore:hover {background:var(--forest)}
 .horizon small,.chapter figcaption {font:normal clamp(10px,.95vw,16px)/1.3 monospace;letter-spacing:.055em}
-.horizon small {position:absolute;right:3.5vw;bottom:4%}
+.horizon small {position:absolute;right:3.5vw;bottom:4%;opacity:.87}
 .chapter {padding:clamp(60px,8vw,160px) 6vw;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:7vw}
 .chapter h2 {font-size:clamp(40px,4.4vw,90px);line-height:1.03;letter-spacing:-.05em;margin-top:.45em}
 .chapter p:not(.marker) {font-size:clamp(18px,1.35vw,26px);max-width:48ch;margin-top:1.1em}
@@ -46,10 +46,10 @@
 }
 @media(max-width:760px){
   .desert-header .header-inner {width:89%}
-  .horizon {align-items:start;padding:clamp(110px,15svh,160px) 5.5vw 330px;min-height:100svh}
-  .horizon img {top:auto;height:56%;object-position:77% center}
-  .horizon::before {background:linear-gradient(180deg,var(--midnight) 44%,transparent 69%,transparent 85%,#07101be0)}
-  .horizon h1 {font-size:11.6vw;margin:.5em 0 .4em}
+  .horizon {align-items:start;padding:clamp(105px,14svh,150px) 5.5vw 330px;min-height:100svh}
+  .horizon img {top:auto;height:63%;object-position:84% center}
+  .horizon::before {background:linear-gradient(180deg,var(--midnight) 37%,transparent 62%,transparent 85%,#07101be0)}
+  .horizon h1 {font-size:11.9vw;margin:.5em 0 .4em}
   .horizon .intro {font-size:clamp(17px,4.5vw,22px)}
   .explore {margin-top:1.45em}
   .horizon small {right:5.5vw;bottom:22px}
