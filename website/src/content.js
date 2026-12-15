@@ -1,5 +1,5 @@
 export const pageMeta = {
-  "/": ["EcoXchange — A faster path to data-center power", "EcoXchange coordinates DERs and deployment partners to pursue earlier power pathways for qualified data-center sites facing grid delays."],
+  "/": ["EcoXchange — Modular power systems", "EcoXchange is developing modular on-site power systems for data centers facing grid delays."],
   "/data-centers": ["Data Centers — EcoXchange", "Explore DER-enabled power pathways for data centers facing interconnection queues and grid upgrades."],
   "/partners": ["DER & Project Partners — EcoXchange", "Align storage, generation, and deployment capabilities with qualified data-center power needs."],
   "/platform": ["How It Works — EcoXchange", "See how EcoXchange coordinates site requirements, DER options, partners, and operating evidence toward deployment."],
@@ -25,7 +25,7 @@ export const pageContent = {
     eyebrow: "For data-center operators and developers",
     title: "Power timelines need another path.",
     summary: "When a queue or grid upgrade puts growth on hold, suitable onsite resources may support an earlier power phase. EcoXchange coordinates the DER and delivery pathway around your site's real requirements.",
-    image: "/assets/ecoxchange-campus-aerial.webp",
+    image: "/assets/desert.webp",
     action: ["Explore your power path", "/assessment"],
     stats: [["Required firm load", "MW needed at the customer ramp milestone"], ["Effective firm supply", "Capacity physically available by that same date"], ["Bridge requirement", "The remaining MW/time shortfall to solve"]],
     sections: [["Define the ramp", "Map required MW by phase, first occupancy, later expansion milestones, critical load, flexible load, and the reliability standard."], ["Count only firm supply", "Separate physically available utility and onsite capacity from requested, queued, studied, or announced MW."], ["Convert MW into a duty profile", "Define when the shortfall begins, how long it lasts, hours per day, response time, redundancy, recharge or fuel needs, and the exit date."], ["Engineer the bridge", "Match the duty profile with dependable generation, storage, flexible demand, and distributed renewables without double-counting capacity."]]
