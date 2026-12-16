@@ -34,7 +34,8 @@ export function HomePage() {
       <div><p className="marker">02 &nbsp; / &nbsp; Applications</p>
         <h2>The first data hall sets the pace.</h2>
         <p>Start with the power needed on opening day. Compare that with the supply the utility can commit to by then.</p>
-        <a href="/applications#estimate">Estimate your power gap ↗</a>
+        <a href="/applications#estimate">Estimate your power gap ↗</a><br />
+        <a href="/site-scout">Explore the grid in Site Scout ↗</a>
       </div>
       <div className="sectors">
         <h3>Data centers</h3><p>Our first focus is developers bringing compute online in stages while they wait for grid upgrades.</p>
