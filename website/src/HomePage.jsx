@@ -1,13 +1,15 @@
 export function HomePage() {
   return <div className="desert">
     <section className="horizon" aria-labelledby="mission">
-      <img src="/assets/desert.webp" alt="" width="1672" height="941" fetchPriority="high" />
+      <div className="land" aria-hidden="true"></div>
+      <img className="unit" src="/assets/m250.webp" alt="Concept rendering of the EcoXchange M250 enclosure" width="1536" height="1024" fetchPriority="high" />
       <div className="mission-copy">
+        <p className="marker">Modular power systems</p>
         <h1 id="mission">Expand where<br />you can build.</h1>
         <p className="intro">We’re developing modular power systems for data centers that can’t wait for grid upgrades.</p>
-        <a className="explore" href="#system">Our technology <span aria-hidden="true">↓</span></a>
+        <a className="explore" href="#system">Explore the system <span aria-hidden="true">↓</span></a>
       </div>
-      <small>New Mexico &nbsp; / &nbsp; Concept render</small>
+      <small>M250 &nbsp; / &nbsp; Concept render</small>
     </section>
     <section className="chapter" id="system">
       <div>
