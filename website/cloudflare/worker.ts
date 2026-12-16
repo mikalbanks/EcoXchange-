@@ -17,10 +17,10 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/bankability": "/financeability",
   "/method": "/platform",
   "/invest": "/financeability",
-  "/power-flexibility": "/applications", "/data-centers",
+  "/power-flexibility": "/data-centers",
 };
 
-const PUBLIC_ROUTES = new Set(["/", "/data-centers", "/partners", "/platform", "/financeability", "/pilot", "/case-studies", "/insights", "/about", "/faq", "/assessment", "/site-scout", "/contact", "/privacy", "/terms", "/accessibility"]);
+const PUBLIC_ROUTES = new Set(["/", "/applications", "/data-centers", "/partners", "/platform", "/financeability", "/pilot", "/case-studies", "/insights", "/about", "/faq", "/assessment", "/site-scout", "/contact", "/privacy", "/terms", "/accessibility"]);
 
 type Assessment = {
   firstName: string;
