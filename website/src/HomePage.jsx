@@ -17,7 +17,7 @@ export function HomePage() {
         <h2>Start with the first phase.</h2>
         <p>A campus may need power for its first data hall years before it reaches full capacity. We’re designing a modular microgrid that can grow with the site.</p>
         <p>The design brings on-site generation, battery storage and controls together. Our engineering goal is to add capacity while critical loads stay online.</p>
-        <a href="/platform">Explore the platform ↗</a>
+        <a href="/platform">Explore the M250 ↗</a>
       </div>
       <figure>
         <img src="/assets/ecoxchange-switchgear-hero.webp" loading="lazy" width="1672" height="941" alt="Electrical switchgear with copper busbars" />
@@ -28,6 +28,7 @@ export function HomePage() {
       <div>
         <p className="marker">Applications</p>
         <h2>Where power sets the schedule.</h2>
+        <a href="/applications">Estimate your power gap ↗</a>
       </div>
       <div className="sectors">
         <h3>Data centers</h3>

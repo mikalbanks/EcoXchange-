@@ -1,13 +1,14 @@
 export const pageMeta = {
   "/": ["EcoXchange — Modular power systems", "EcoXchange is developing modular on-site power systems for data centers facing grid delays."],
-  "/data-centers": ["Data Centers — EcoXchange", "Explore DER-enabled power pathways for data centers facing interconnection queues and grid upgrades."],
+  "/data-centers": ["Data Centers — EcoXchange", "Plan first-phase power for data halls and campus expansion."],
   "/partners": ["DER & Project Partners — EcoXchange", "Align storage, generation, and deployment capabilities with qualified data-center power needs."],
-  "/platform": ["How It Works — EcoXchange", "See how EcoXchange coordinates site requirements, DER options, partners, and operating evidence toward deployment."],
+  "/platform": ["M250 Technology — EcoXchange", "Explore M250 design targets and our plan to test capacity expansion under load."],
+  "/applications": ["Applications — EcoXchange", "Estimate the gap between first-phase power needs and available supply."],
   "/financeability": ["DER Deployment & Financing — EcoXchange", "Coordinate financing when capital is required to get screened distributed-energy capacity into service."],
   "/pilot": ["90-Day DER Pilot — EcoXchange", "Validate telemetry, control logic, operating fit, and expansion economics on a baseline 2 MW scope."],
   "/case-studies": ["Field Patterns — EcoXchange", "Illustrative data-center power-gap patterns and the readiness work they require."],
   "/insights": ["Insights — EcoXchange", "Perspectives on data-center power timelines, distributed energy resources, and deployment requirements."],
-  "/about": ["About — EcoXchange", "EcoXchange coordinates DER-enabled power pathways for data-center projects."],
+  "/about": ["Company — EcoXchange", "Why EcoXchange is developing modular energy infrastructure in Georgia."],
   "/faq": ["FAQ — EcoXchange", "Answers about DER-enabled power pathways, project fit, utility requirements, and EcoXchange's current role."],
   "/site-scout": ["Site Scout — Data Center & Renewable Energy Screening | EcoXchange", "Explore sourced U.S. data-center, solar, wind and battery-storage site screening with transmission mapping and a pathway to qualified power-development conversations."],
   "/assessment": ["Explore Your Power Path — EcoXchange", "Share site details so EcoXchange can determine fit and next steps for a DER-enabled power pathway."],
@@ -77,7 +78,7 @@ export const insightItems = [
 ];
 
 export const faqs = [
-  ["What does EcoXchange do today?", "EcoXchange qualifies data-center power opportunities and coordinates DER resources and deployment partners. We bring site needs, utility requirements, technical constraints, and operating evidence into a practical pathway."],
+  ["What does EcoXchange do today?", "We are developing the M250 modular power system and assessing sites where available supply falls short of planned demand. The M250 is a pre-prototype design."],
   ["Can DERs avoid an interconnection queue or grid upgrade?", "Sometimes DERs can support an earlier or phased power strategy, but they do not universally bypass queues or eliminate upgrades. The answer depends on the site, utility rules, permitting, interconnection, technical fit, approvals, and economics."],
   ["Does EcoXchange develop or own DER assets?", "Not as a current general offering. EcoXchange aims to develop and own DER assets in the future; today it coordinates qualified resources and delivery partners."],
   ["What is a data-center power gap?", "It is the MW/time difference between the firm load a site needs at a specific ramp milestone and the effective firm supply physically available by that same date. The gap is incomplete until duration, response, reliability, recharge or fuel, and exit timing are defined."],
